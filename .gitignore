@@ -1,0 +1,80 @@
+# Dependencies and build output
+node_modules/
+dist/
+.tools/
+*.tsbuildinfo
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+.coverage
+htmlcov/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials/
+secrets/
+
+# Local runtime state, ledgers and artifacts
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+data/
+artifacts/
+logs/
+*.log
+
+# Private source materials
+my-resume.pdf
+private/
+local/
+
+# Unverified scraped/reference assets (not required by the Agent runtime)
+reference_templates/
+scripts/scrape_templates.py
+scripts/extract_styles.py
+public/icons.svg
+
+# Legacy resume editor kept locally, excluded from the Agent-focused portfolio
+src/components/
+src/composables/
+src/config/
+src/stores/
+src/templates/
+src/utils/
+src/services/ai.ts
+src/types/resume.ts
+src/views/Editor.vue
+src/views/Home.vue
+src/views/ImportTargetedResumes.vue
+src/views/Preview.vue
+
+# Local agent control and internal handoff history
+.agents/
+.codex/
+AGENTS.md
+jd_resume_agent_codex_handoff/
+M*_STATUS.md
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

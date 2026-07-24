@@ -1,0 +1,6 @@
+fastapi>=0.135,<0.136
+pydantic>=2.12,<3
+uvicorn>=0.41,<0.42
+httpx>=0.28,<0.29
+PyMuPDF>=1.27,<1.28
+cryptography>=48,<50
